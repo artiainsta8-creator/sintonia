@@ -1,5 +1,125 @@
 [
  {
+  "id": "r01",
+  "file": "podcast/01-o-poder-do-recomeco.mp3",
+  "title": "1. O Poder do Recomeço",
+  "artist": "Recomeço · narração Otávio",
+  "album": "Recomeço · audiobook",
+  "duration": 470,
+  "tags": [
+   "Podcast",
+   "Relaxar"
+  ],
+  "ordem": 1,
+  "size": 7516302,
+  "url": "sons/podcast/01-o-poder-do-recomeco.mp3"
+ },
+ {
+  "id": "r02",
+  "file": "podcast/02-pequenas-vitorias.mp3",
+  "title": "2. A Força das Pequenas Vitórias",
+  "artist": "Recomeço · narração Otávio",
+  "album": "Recomeço · audiobook",
+  "duration": 460,
+  "tags": [
+   "Podcast",
+   "Relaxar"
+  ],
+  "ordem": 2,
+  "size": 7367519,
+  "url": "sons/podcast/02-pequenas-vitorias.mp3"
+ },
+ {
+  "id": "r03",
+  "file": "podcast/03-quando-a-tempestade-chega.mp3",
+  "title": "3. Quando a Tempestade Chega",
+  "artist": "Recomeço · narração Otávio",
+  "album": "Recomeço · audiobook",
+  "duration": 444,
+  "tags": [
+   "Podcast",
+   "Relaxar"
+  ],
+  "ordem": 3,
+  "size": 7111722,
+  "url": "sons/podcast/03-quando-a-tempestade-chega.mp3"
+ },
+ {
+  "id": "r04",
+  "file": "podcast/04-gratidao.mp3",
+  "title": "4. Gratidão, o Olhar que Muda Tudo",
+  "artist": "Recomeço · narração Otávio",
+  "album": "Recomeço · audiobook",
+  "duration": 438,
+  "tags": [
+   "Podcast",
+   "Relaxar"
+  ],
+  "ordem": 4,
+  "size": 7006403,
+  "url": "sons/podcast/04-gratidao.mp3"
+ },
+ {
+  "id": "r05",
+  "file": "podcast/05-o-silencio-que-cura.mp3",
+  "title": "5. O Silêncio que Cura",
+  "artist": "Recomeço · narração Otávio",
+  "album": "Recomeço · audiobook",
+  "duration": 465,
+  "tags": [
+   "Podcast",
+   "Relaxar"
+  ],
+  "ordem": 5,
+  "size": 7438979,
+  "url": "sons/podcast/05-o-silencio-que-cura.mp3"
+ },
+ {
+  "id": "r06",
+  "file": "podcast/06-proposito.mp3",
+  "title": "6. Propósito, a Razão de Levantar",
+  "artist": "Recomeço · narração Otávio",
+  "album": "Recomeço · audiobook",
+  "duration": 435,
+  "tags": [
+   "Podcast",
+   "Relaxar"
+  ],
+  "ordem": 6,
+  "size": 6963772,
+  "url": "sons/podcast/06-proposito.mp3"
+ },
+ {
+  "id": "r07",
+  "file": "podcast/07-o-amor-que-fica.mp3",
+  "title": "7. O Amor que Fica",
+  "artist": "Recomeço · narração Otávio",
+  "album": "Recomeço · audiobook",
+  "duration": 460,
+  "tags": [
+   "Podcast",
+   "Relaxar"
+  ],
+  "ordem": 7,
+  "size": 7354128,
+  "url": "sons/podcast/07-o-amor-que-fica.mp3"
+ },
+ {
+  "id": "r08",
+  "file": "podcast/08-seja-luz.mp3",
+  "title": "8. Seja Luz",
+  "artist": "Recomeço · narração Otávio",
+  "album": "Recomeço · audiobook",
+  "duration": 445,
+  "tags": [
+   "Podcast",
+   "Relaxar"
+  ],
+  "ordem": 8,
+  "size": 7115885,
+  "url": "sons/podcast/08-seja-luz.mp3"
+ },
+ {
   "id": "w01",
   "file": "worship/01-preludio.mp3",
   "title": "1. Prelúdio",
