@@ -1,6 +1,6 @@
 // Service worker do Sintonia: guarda a interface para abrir sem internet e
 // serve as faixas baixadas (Cache API), inclusive pedidos com Range (avançar/voltar).
-const SHELL = 'sintonia-shell-v5';
+const SHELL = 'sintonia-shell-v6';
 const AUDIO = 'dormir-audio-v1'; // nome antigo mantido para não perder faixas já baixadas
 const FILES = ['./', 'sintonia.css', 'sintonia.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 
