@@ -733,5 +733,85 @@
   ],
   "size": 9600984,
   "url": "sons/5-tons-delta-binaural.mp3"
+ },
+ {
+  "id": "m01",
+  "file": "mentalidade/output/mentalidade_01-o-poder-da-decisao.mp3",
+  "title": "1. O Poder da Decisão",
+  "artist": "Mentalidade Vencedora · narração Waldo",
+  "album": "Mentalidade Vencedora · audiobook",
+  "duration": 660,
+  "tags": [
+   "Motivacional",
+   "Dormir",
+   "Audiobook"
+  ],
+  "ordem": 100,
+  "size": 10554884,
+  "url": "sons/mentalidade/output/mentalidade_01-o-poder-da-decisao.mp3"
+ },
+ {
+  "id": "m02",
+  "file": "mentalidade/output/mentalidade_02-disciplina-e-liberdade.mp3",
+  "title": "2. Disciplina é Liberdade",
+  "artist": "Mentalidade Vencedora · narração Waldo",
+  "album": "Mentalidade Vencedora · audiobook",
+  "duration": 635,
+  "tags": [
+   "Motivacional",
+   "Dormir",
+   "Audiobook"
+  ],
+  "ordem": 101,
+  "size": 10165350,
+  "url": "sons/mentalidade/output/mentalidade_02-disciplina-e-liberdade.mp3"
+ },
+ {
+  "id": "m03",
+  "file": "mentalidade/output/mentalidade_03-fracasso-como-professor.mp3",
+  "title": "3. O Fracasso como Professor",
+  "artist": "Mentalidade Vencedora · narração Waldo",
+  "album": "Mentalidade Vencedora · audiobook",
+  "duration": 631,
+  "tags": [
+   "Motivacional",
+   "Dormir",
+   "Audiobook"
+  ],
+  "ordem": 102,
+  "size": 10098478,
+  "url": "sons/mentalidade/output/mentalidade_03-fracasso-como-professor.mp3"
+ },
+ {
+  "id": "m04",
+  "file": "mentalidade/output/mentalidade_04-mentalidade-abundancia.mp3",
+  "title": "4. Mentalidade de Abundância",
+  "artist": "Mentalidade Vencedora · narração Waldo",
+  "album": "Mentalidade Vencedora · audiobook",
+  "duration": 621,
+  "tags": [
+   "Motivacional",
+   "Dormir",
+   "Audiobook"
+  ],
+  "ordem": 103,
+  "size": 9940491,
+  "url": "sons/mentalidade/output/mentalidade_04-mentalidade-abundancia.mp3"
+ },
+ {
+  "id": "m05",
+  "file": "mentalidade/output/mentalidade_05-legado-impacto.mp3",
+  "title": "5. O Legado que Você Deixa",
+  "artist": "Mentalidade Vencedora · narração Waldo",
+  "album": "Mentalidade Vencedora · audiobook",
+  "duration": 587,
+  "tags": [
+   "Motivacional",
+   "Dormir",
+   "Audiobook"
+  ],
+  "ordem": 104,
+  "size": 9394216,
+  "url": "sons/mentalidade/output/mentalidade_05-legado-impacto.mp3"
  }
 ]
